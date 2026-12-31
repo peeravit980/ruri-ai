@@ -2,12 +2,28 @@
 
 ผู้ช่วย AI สั่งงานคอมพิวเตอร์ด้วยเสียงภาษาไทยและอังกฤษ (Native Qt6 UI, ไม่ต้องใช้ API Key ในโหมดพื้นฐาน)
 
-## ดาวน์โหลด (Download)
+## ดาวน์โหลดและติดตั้ง (Download & Install)
 
-- **ดาวน์โหลดแบบไฟล์เดียว (แนะนำ — ไม่ต้องติดตั้ง Python):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/RuriAI.exe
-  - หาก Windows ขึ้นหน้าต่าง SmartScreen ให้กด **More info** → **Run anyway**
-- **ดาวน์โหลดแบบ ZIP (สำรองกรณี Windows Smart App Control บล็อกไฟล์ `.exe` ที่ไม่ได้เซ็นชื่อ):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/Ruri-AI-v1.0.0-Windows.zip
-- **หน้าดาวน์โหลดล่าสุด:** https://github.com/peeravit980/ruri-ai/releases/latest
+### ⭐ วิธีที่ 1: ติดตั้ง 1 บรรทัดผ่าน `pip` (แนะนำ — ไม่ติด Windows Smart App Control 100%)
+
+ต้องมี **Python 3.11+** (https://www.python.org/downloads/ — ติ๊กถูก **"Add python.exe to PATH"**)
+
+เปิด **PowerShell** หรือ **Terminal** แล้ววางคำสั่งนี้:
+
+```powershell
+pip install "ai-eyes-arms-legs[voice,gui] @ https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/ai_eyes_arms_legs-1.0.0-py3-none-any.whl"
+python -m app.shortcut
+pythonw -m app
+```
+
+> วิธีนี้รันผ่าน `pythonw.exe` ที่เซ็นชื่อดิจิทัลโดย Python Software Foundation โดยตรง และไม่ติดป้าย Mark of the Web จึงผ่าน **Windows 11 Smart App Control** ได้โดยไม่ต้องปิดระบบความปลอดภัย
+
+### วิธีที่ 2: ไฟล์อื่นในหน้า Release v1.0.0
+
+- **หน้า Release v1.0.0:** https://github.com/peeravit980/ruri-ai/releases/tag/v1.0.0
+- **Wheel (`.whl`):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/ai_eyes_arms_legs-1.0.0-py3-none-any.whl
+- **ZIP (`Install_Ruri_AI.bat`):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/Ruri-AI-v1.0.0-Windows.zip (ถ้าติด Smart App Control ให้คลิกขวาไฟล์ ZIP → **Properties** → ติ๊ก **Unblock** → OK ก่อนแตกไฟล์)
+- **Standalone `.exe` (`RuriAI.exe`):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/RuriAI.exe (ใช้ได้เฉพาะเครื่องที่ปิด Smart App Control — เนื่องจากเป็นไฟล์ `.exe` ที่ไม่ได้เซ็นชื่อเชิงพาณิชย์)
 
 ## ความสามารถหลัก (Features)
 
