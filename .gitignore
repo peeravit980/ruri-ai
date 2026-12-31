@@ -1,0 +1,20 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Build & release artifacts
+build/
+dist/
+release/
+
+# Local runtime & private data
+.voice_bridge/
+.env
+*.log
+test_capture.png
+PROJECT_GUIDE.md
+AIControlCenter.spec
+demo_eyes.py
