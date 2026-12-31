@@ -22,7 +22,8 @@ pythonw -m app
 
 - **หน้า Release v1.0.0:** https://github.com/peeravit980/ruri-ai/releases/tag/v1.0.0
 - **Wheel (`.whl`):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/ai_eyes_arms_legs-1.0.0-py3-none-any.whl
-- **ZIP (`Install_Ruri_AI.bat`):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/Ruri-AI-v1.0.0-Windows.zip (ถ้าติด Smart App Control ให้คลิกขวาไฟล์ ZIP → **Properties** → ติ๊ก **Unblock** → OK ก่อนแตกไฟล์)
+- **ZIP (ไม่ติด Smart App Control เมื่อเปิดไฟล์ `.py` / `.pyw`):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/Ruri-AI-v1.0.0-Windows.zip
+  - แตกไฟล์แล้วดับเบิลคลิก **`Install_Ruri_AI.py`** (ติดตั้ง + สร้างไอคอน **`Ruri AI`** บน Desktop) และเปิดครั้งต่อไปด้วย **`Ruri_AI.pyw`** หรือไอคอนบน Desktop (เลี่ยง `.bat` ที่ติดป้าย Mark of the Web)
 - **Standalone `.exe` (`RuriAI.exe`):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/RuriAI.exe (ใช้ได้เฉพาะเครื่องที่ปิด Smart App Control — เนื่องจากเป็นไฟล์ `.exe` ที่ไม่ได้เซ็นชื่อเชิงพาณิชย์)
 
 ## ความสามารถหลัก (Features)
