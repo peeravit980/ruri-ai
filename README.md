@@ -4,8 +4,10 @@
 
 ## ดาวน์โหลด (Download)
 
+- **ดาวน์โหลดแบบไฟล์เดียว (แนะนำ — ไม่ต้องติดตั้ง Python):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/RuriAI.exe
+  - หาก Windows ขึ้นหน้าต่าง SmartScreen ให้กด **More info** → **Run anyway**
+- **ดาวน์โหลดแบบ ZIP (สำรองกรณี Windows Smart App Control บล็อกไฟล์ `.exe` ที่ไม่ได้เซ็นชื่อ):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/Ruri-AI-v1.0.0-Windows.zip
 - **หน้าดาวน์โหลดล่าสุด:** https://github.com/peeravit980/ruri-ai/releases/latest
-- **ดาวน์โหลดตรง (Windows v1.0.0):** https://github.com/peeravit980/ruri-ai/releases/download/v1.0.0/Ruri-AI-v1.0.0-Windows.zip
 
 ## ความสามารถหลัก (Features)
 
